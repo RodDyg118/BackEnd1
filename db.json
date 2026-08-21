@@ -1,0 +1,114 @@
+{
+  "desenvolvedoras": [
+    {
+      "id": 1,
+      "nome": "CD Projekt Red",
+      "pais": "Polônia",
+      "fundacao": 1994,
+      "status_operacional": "Ativo"
+    },
+    {
+      "id": 2,
+      "nome": "ConcernedApe",
+      "pais": "Estados Unidos",
+      "fundacao": 2012,
+      "status_operacional": "Ativo"
+    },
+    {
+      "id": 4,
+      "nome": "Valve",
+      "pais": "Estados Unidos",
+      "fundacao": 1996,
+      "status_operacional": "Ativo"
+    },
+    {
+      "id": 5,
+      "nome": "Mojang Studios",
+      "pais": "Suécia",
+      "fundacao": 2009,
+      "status_operacional": "Ativo"
+    },
+    {
+      "id": 6,
+      "nome": "Creepy Jar",
+      "pais": "Polonia",
+      "fundacao": 2016,
+      "status_operacional": "Ativo"
+    },
+    {
+      "id": 7,
+      "nome": "Endnight Games",
+      "pais": "Canadá",
+      "fundacao": 2013,
+      "status_operacional": "Ativo"
+    }
+  ],
+  "plataformas": [
+    {
+      "id": 1,
+      "nome": "PC (Steam)",
+      "fabricante": "Valve",
+      "tipo": "Computador",
+      "ano_lancamento": "1981"
+    },
+    {
+      "id": 2,
+      "nome": "PlayStation 5",
+      "fabricante": "Sony",
+      "tipo": "Console de Mesa",
+      "ano_lancamento": "2020"
+      
+    },
+    {
+      "id": 3,
+      "nome": "Xbox Series X",
+      "fabricante": "Microsoft",
+      "tipo": "Console de Mesa",
+      "ano_lancamento":"2020"
+    },
+    {
+      "id": 4,
+      "nome": "Nintendo Switch",
+      "fabricante": "Nintendo",
+      "tipo": "Híbrido",
+      "ano_lancamento":"2017 "
+    },
+    {
+      "id": 5,
+      "nome": "Mobile",
+      "fabricante": "Várias",
+      "tipo": "Smartphone",
+      "ano_lancamento":"1994"
+    }
+  ],
+  "jogos": [
+    {
+      "id": 1,
+      "titulo": "Cyberpunk 2077",
+      "preco": 199.99,
+      "desenvolvedoraId": 1,
+      "plataformaId": 1
+    },
+    {
+      "id": 2,
+      "titulo": "Stardew Valley",
+      "preco": 24.99,
+      "desenvolvedoraId": 2,
+      "plataformaId": 4
+    },
+    {
+      "id": 4,
+      "titulo": "Portal 2",
+      "preco": 32.99,
+      "desenvolvedoraId": 4,
+      "plataformaId": 1
+    },
+    {
+      "id": 5,
+      "titulo": "Minecraft",
+      "preco": 74.5,
+      "desenvolvedoraId": 5,
+      "plataformaId": 5
+    }
+  ]
+}
